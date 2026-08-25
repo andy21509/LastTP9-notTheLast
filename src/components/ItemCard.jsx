@@ -1,6 +1,8 @@
-function ItemCard({ anime, agregarFavorito, sacarFavorito, favorito }) {
+import "./ItemCard.css";
+function ItemCard({ anime, onAddFavorite, onRemoveFavorite, favorito }) {
     const { mal_id, title, images, type, episodes, score } = anime;
 
+    
     return (
         <section className="anime-card">
             <img src={images.jpg.image_url} alt={title} />
@@ -8,12 +10,11 @@ function ItemCard({ anime, agregarFavorito, sacarFavorito, favorito }) {
             <div className="anime-info">
                 <h2>{title}</h2>
 
-                <p>Tipo: {type || "Desconocido"}</p>
+                <p>Tipo: {type }</p>
 
-                <p>Capitulos: {episodes ?? "Desconocido"}</p>
+                <p>Capitulos: {episodes}</p>
 
-                <p>Puntuacion: {" "} {score}</p>
-
+                <p>Puntuacion: {score}</p>
 
                 {favorito ? (
                     <button onClick={() => onRemoveFavorite(mal_id)}>

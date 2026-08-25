@@ -1,0 +1,55 @@
+.anime-card {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  min-height: 260px;
+  background: linear-gradient(to bottom right, #804afd, #270672);
+  border: 2px solid #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(62, 37, 120, 0.08);
+}
+
+.anime-card img {
+  width: 42%;
+  min-width: 42%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  background: #e9e2ff;
+}
+
+.anime-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  padding: 18px 20px;
+  text-align: left;
+}
+
+.anime-info h2 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1;
+  color: #ffffff;
+}
+
+.anime-info p {
+  margin: 0;
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.anime-info button {
+  margin-top: 8px;
+  align-self: flex-start;
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  background: #24056b;
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 14px;
+  cursor: pointer;
+}

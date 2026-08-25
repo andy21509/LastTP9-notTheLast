@@ -2,14 +2,14 @@ import axios from "axios";
 
 const API_URL = "https://api.jikan.moe/v4";
 
-export const explosionDeAnimeUwU = async () => {
-    const response = await axios.get(`${API_URL}/top/anime`);
+export const obtenerAnimes = async () => {
+    const response = await axios.get(`${API_URL}/anime`);
 
     return response.data.data;
 };
 
-export const BUscarunanimeSIgma = async (query) => {
-    const response = await axios.get(`${API_URL}/anime`, {
+export const buscarAnimes = async (query) => {
+    const response = await axios.get(`${API_URL}`, {
         params: {
             q: query
         }
@@ -18,8 +18,3 @@ export const BUscarunanimeSIgma = async (query) => {
     return response.data.data;
 };
 
-export const NaaarutooooooIDID = async (id) => {
-    const response = await axios.get(`${API_URL}/anime/${id}`);
-
-    return response.data.data;
-};
