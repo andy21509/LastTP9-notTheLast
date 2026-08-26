@@ -1,0 +1,7 @@
+Nombre del proyecto: LastTP9-notTheLast (intentamos usar la api de lastfm y no funciono)
+integrantes: Lucas Roitman, Andres Furland y Nicolas navarro
+API utilizada: https://api.jikan.moe/v4
+descripcion: una web que busca animes. Podes ver q tipo de anime es, cuantos capitulos tiene y su puntuacion. los podes agregar a favoritos y sacarlos
+Explicación de cómo organizaron los componentes: ordenamos en header, itemcard, item list, search bar y api. 
+react: css aparte, la api funciona perfectio, nombres de etiquetas parecidas a html
+react native: css se hace en el mismo componente, la api no funciona, etiquetas con nombres totalmente distintos a react

@@ -9,7 +9,7 @@ export const obtenerAnimes = async () => {
 };
 
 export const buscarAnimes = async (query) => {
-    const response = await axios.get(`${API_URL}`, {
+    const response = await axios.get(`${API_URL}/anime`, {
         params: {
             q: query
         }
@@ -18,3 +18,4 @@ export const buscarAnimes = async (query) => {
     return response.data.data;
 };
 
+//no funciona en react native
